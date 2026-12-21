@@ -2,6 +2,14 @@
 
 Browse meal categories on a single Android screen backed by TheMealDB.
 
+## Screen previews
+
+The original app screenshot shows the category list populated with meal data.
+
+| [Meal categories](app/src/main/res/layout/category_item.xml) |
+| :---: |
+| <img src="screenshot/dd.jpg" width="235" alt="Meal categories"> |
+
 ## How it works
 
 The ViewModel calls GetMealz, which delegates to a repository. Retrofit requests categories.php. The screen collects StateFlow updates and the adapter binds the results with Glide images. Hilt supplies the dependencies.
@@ -15,7 +23,3 @@ Open the repository root in Android Studio. Install Android SDK Platform 33 for 
 ## Try it
 
 Load the list online and compare a category name and image with the API response. The endpoint supplies category summaries, so a category row represents a group of meals.
-
-## Preview
-
-![Meal category list](screenshot/dd.jpg)
